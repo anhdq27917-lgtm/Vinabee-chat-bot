@@ -20,7 +20,7 @@ CAU_HOI_GOI_Y = [
     "Mỗi mã QR tạo được bao nhiêu câu chuyện?",
     "Đơn hàng bao nhiêu tiền thì được miễn phí giao hàng?",
 ]
-GOI_Y_O_NHAP = "Nhập câu hỏi hoặc gõ \"nhân viên\" để gặp tư vấn viên...""
+GOI_Y_O_NHAP = "Nhập câu hỏi"
 HOTLINE = "1900 636 979"
 MAU_CHU_DAO = "#0054A6" (Xanh dương nhận diện đặc trưng của Vinamilk)
 LOGO = "vinamilk-kidstory-logo.png"  
