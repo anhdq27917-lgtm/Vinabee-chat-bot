@@ -22,7 +22,7 @@ CAU_HOI_GOI_Y = [
 ]
 GOI_Y_O_NHAP = "Nhập câu hỏi"
 HOTLINE = "1900 636 979"
-MAU_CHU_DAO = "#0054A6" (Xanh dương nhận diện đặc trưng của Vinamilk)
+MAU_CHU_DAO = "#0054A6" (Xanh dương nhận diện đặc trưng của Vinamilk),
 LOGO = "vinamilk-kidstory-logo.png"  
 # =====================================================================================
 
